@@ -1,5 +1,5 @@
 Words and text are translated to Danish. All right now is written in Python
-
+ALSO i need to upload to github
 Plans:
 > _Add more words. Priority 1_ DONE 
 > Add multiple choice. Priority 1
